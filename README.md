@@ -1,2 +1,6 @@
 # WeddingHallBooking
-A simple Java-based application for booking wedding halls, managing availability, storing customer details, and generating booking summaries
+A Java-based project designed to manage wedding hall bookings in a clear and organized manner. This application allows users to easily check the availability of halls, select the required date, and confirm a booking without any confusion. It records important customer details such as name, phone number, event type, and booking date, making the entire process clean and well-structured. The system prevents double bookings by verifying the date and hall status before confirming the reservation, which helps maintain accuracy and avoids clashes.
+
+All booking information is stored in a simple format so that administrators can quickly view, update, or manage the data whenever needed. The application also generates a proper booking summary that gives a complete snapshot of the reservation details, making it useful for both customers and hall managers.
+
+This project demonstrates the use of core Java concepts like classes, objects, arrays, methods, and basic input-output handling. It shows how a real-world booking system can be converted into a working software solution. Overall, this Wedding Hall Booking application provides a neat, efficient, and beginner-friendly approach for managing hall reservations using Java.
